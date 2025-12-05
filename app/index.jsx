@@ -87,6 +87,7 @@ export default function LoginScreen({ navigation }) {
       <TextInput
         label="Senha"
         value={senha} // 🏗️ use a variavel que o react precisa monitorar, ou seja, aquela que ele precisa saber que mudou. 
+        mode="outlined"
         onChangeText={setSenha} // 🏗️ Atualiza o estado 'email' quando o usuário digita, chame a função responsável por atualizar o valor da variavel email. // Desativa auto-capitalização
         secureTextEntry={true}
         style={styles.input}
@@ -108,7 +109,7 @@ export default function LoginScreen({ navigation }) {
       {/* Quando clicado, navega para a tela de cadastro (criaremos na Parte 2) */}
       <Button 
         mode="text" 
-        onPress={() => navigation.navigate('Cadastro')}
+        onPress={() => router.replace('Cadastro')}
         style={styles.botaoTexto}
       >
         Não tem conta? Cadastre-se
